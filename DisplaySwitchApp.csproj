@@ -10,11 +10,4 @@
     <SelfContained>false</SelfContained>
   </PropertyGroup>
 
-  <ItemGroup>
-    <!-- Legacy v1 - superseded by Program.cs (v6). Kept in tree only so its
-         source-history is preserved; dropped in a follow-up commit. -->
-    <Compile Remove="DisplaySwitch.cs" />
-    <None Include="DisplaySwitch.cs" />
-  </ItemGroup>
-
 </Project>
