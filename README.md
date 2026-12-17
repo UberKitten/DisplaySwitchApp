@@ -1,7 +1,7 @@
 # DisplaySwitchApp
 
-CCD-based Windows display configuration CLI. Used by `~/bin/display-switch.ps1`
-to flip between the ultrawide/TV/iPad/mirror layouts.
+CCD-based Windows display configuration CLI. Scriptable from PowerShell or
+batch scripts to switch display layouts and DPI scaling.
 
 ## Commands
 
